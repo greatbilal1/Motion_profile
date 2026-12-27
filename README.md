@@ -16,6 +16,14 @@ This repository is a template. Swap in your own photo and text and you have your
 - **Fullscreen mode.**
 - **Profile tabs:** keyboard-accessible tabs that work on desktop and mobile.
 
+![The profile page with a placeholder portrait](docs/images/screenshot.png)
+
+```mermaid
+flowchart LR
+  P[Your photo] --> E[Particle engine] --> F[Animated portrait]
+  T[profile.ts: your text] --> S[Profile tabs]
+```
+
 ## Quick start
 
 You need [bun](https://bun.sh). Node.js with npm works too.
